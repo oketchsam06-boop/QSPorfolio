@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-<!--Navigation-->
+                <!--Navigation-->
 <header>
     <nav class ="navbar">
         <a href="#home"class="logo>QS<span>.</span></a>
@@ -23,8 +23,17 @@
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#contact" class="contact-btn">Contact Me</a></li>
+
         </ul>
-        <div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+
+        <button class="menu-toggle"
+         id="menuToggle" 
+         aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+        type="button">
+         <i class="fas fa-bars"></i></button>
+        <!--<div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>-->
     </nav>
 </header> 
       <!--Hero section-->
@@ -215,6 +224,13 @@
             </div>
             <div class="contact-container">
                 <div class="contact-info">
+                    <a href="https://wa.me/254719205666?text=Hello%2C%20I%20visited%20your%20QS%20portfolio."
+                            class="whatsapp-btn"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i>
+                                Chat With Me on WhatsApp
+                            </a>
                     <h3>Let's discuss opportunities</h3>
                     <p>I am open to industrial 
                         attachment opportunities,internship and mentorship and profrssional connections</p>
@@ -237,8 +253,27 @@
             <p>&copy; 2024 Lawrence Guya. All rights reserved.</p>
             <p>Designed with passion for the built environment</p>
             <p>OTech Software Solutions</p>
+        <button  class="backToTop" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
         </footer>
-        <button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+             <!--FLOATING WHATSAPP BUTTON-->
+
+        <a
+            href="https://wa.me/254719205666?text=Hello%2C%20I%20am%20interested%20in%20your%20professional%20profile."
+            class="floating-whatsApp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="contact me on whatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <!--BACK TO TOP-->
+        <button
+          class="backToTop"
+          id="backToTop"
+          aria-label="Back to top"
+          type="button"
+          <i class="fas fa-arrow-up"></i>
+        </button>
         <script src="script.js"></script>
     </body>
 </html>

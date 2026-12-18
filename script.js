@@ -1,61 +1,104 @@
-//MOBILE NAVIGATION
-const menuToggle =document.getElementById("menuToggle");
-const navLinks =document.getElementById("navLinks");
-menuToggle.addEventListener("click",()=>{
-    navLinks.classList.toggle("active");
-    const icon = menuToggle.querySelector("i");
-    icon.classList.toggle("fa-bars");
-    icon.classList.toggle("fa-times");
-});
+//MOBILE HAMBURGER NAVIGATION
 
-//CLOSE MENU AFTER CLICKING A LINK
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+if (menuToggle && navLinks){
+     menuToggle.addEventListener("click", ()=>{
 
-document.querrySelectorAll(".nav-links a ").forEach(link=>{
-    link.addEventListener("click",() =>{
-        navLinks.classList.remove("active");
+        const isOpen = navLinks.classList.toggle("active");
 
-        const icon = menuToggle.querySelector("i");
-        icon.classList.add("fa-bars");
-        icon.classList.remove("fa-times");
-    });
-});
+        menuToggle.setAttribute("aria-expanded isOpen");
 
-// AUTOMATIC CURRENT YEAR
+          menuToggle.setAttribute("aria-label", isOpen ? "close navigation manu" : "Open navigation menu");
+          menuToggle.innerHTML = isOpen ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>'
 
-document.getElementById("year").textContent = new Date().getUTCFullYear();
+     });
+     //CLOSE MENU AFTER CLICKING A NAVIGATION LINK
 
-//BACK TO TOP BUTTON
+     navLinks.querySelectorAll("a").forEach(link =>{
+        link.addEventListener("click", ()=>{
+            navLinks.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+             menuToggle.setAttribute("aria-label",
+                "Open navigation menu"
+             );
+             menuToggle.innerHTML = '<i class ="fas fa-bars"></i>';        
+        });
+     });
+
+     //CLOSE MENU AFTER CLICKING OUTSIDE NAVIGATION
+
+     document.addEventListener("click", (event) => {
+        if (
+            !menuToggle.contains(event.target) && !navLinks.contains(event.target)
+        ) {
+            navLinks.classList.remove("active");
+
+    menuToggle.setAttribute("aria-exapanded", "false");
+           menuToggle.setAttribute("aria-label", "Open navigation menu");
+           menuToggle.innerHTML = '<I class = "fas fa-bars"></i>';       
+        }
+     });
+}
+
+//AUTOMATIC CURRENT YEAR
+
+const yearElement = document.getElementById("year");
+
+if(yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+}
+
+
+//BACK  TO TOP
 
 const backToTop = document.getElementById("backToTop");
 
-window.addEventListener("scroll", ()=>{
-    if(window.scrollY > 300) {
-        backToTop.style.dispaly = "block";
-    } else {
-        backToTop.style.display = "none";
-    }
-});
+if(backToTop){
+     
+    window.addEventListener("scroll",()=>{
+        if(window.scrollY > 300) {
+            backToTop.style.dispaly = "flex";
+        }else {
+            backToTop.style.display = "none";
+        }
+    });
 
-backToTop.addEventListener("click", () =>{
-    window.scrollTo({
-        top: 0,
-        behavior:"smooth"
-});
-});
+    backToTop.addEventListener("click",()=>{
 
-//CONTACT FORM
-const contactForm = document.getElementById("contactForm");
-contactForm.addEventListener("submit",(event)=>{
-    event.preventDefault();
-   
-    const name = document.getElementById ("name").ValueMax.trim();
-    const email = document.getElementById("email").Value.trim();
-    const subject = document.getElementById("subject").Value.trim();
-    const message = document.getElementById("message").Value.trim();
-    const recipient = "lawrenceguya@gmail.com";
+        window.scrollTo({
+            top: 0,
+            behavior:"smooth"
+        });
+    });
+}
 
-    const mailSubject = encodeURIComponent(subject);
-    const mailBody = encodeURIComponent('Hello,\n\n${message}\n\nFrom: ${name}\nEmail: ${email}'
-    );
-      window.location.href = 'mailto:${recipient};?subject=$ { mailSubject} $body=${mailBody}';
-});
+     //CONTACT FORM
+
+     const contactForm = document.getElementById("contactForm");
+
+     if(contactForm) {
+        contactForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+
+          const name = document.getElementById("name").ariaValueMax.trim();  
+          const email = document.getElementById("email").ariaValueMax.trim();
+           const subject = document.getElementById("subject").ariaValueMax.trim(); 
+            const message = document.getElementById("message").ariaValueMax.trim();     
+            const recipient = "oketchsam06@gmail.com";
+
+            const mailSubject = encodeURIComponent(subject);
+            const mailBody = encodeURIComponent(`Hello Samuel,
+                ${message}
+                From: ${name}
+                Email: ${email}`
+                );
+                
+                 const mailtoLink = `mailto:${recipient}?subject=$
+                 {mailSubject}&body=${mailBody}`;
+
+                   Window.location.href = mailtoLink;
+
+        });
+     }

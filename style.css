@@ -125,7 +125,7 @@ header{
 }
 
 .hero-content{
-    max-width: 620;
+    max-width: 620px;
 }
 
 .intro{
@@ -518,127 +518,234 @@ footer{
 
 /*BACK TO TOP*/
 
-#backToTop {
+.backToTop {
     position:fixed;
     bottom:25px;
     right:25px;
     width:45px;
     height:45px;
     background: var(--gold);
-    color:white;
+    color:rgb(218, 163, 25);
     border:none;
     border-radius:50%;
     cursor:pointer;
     display:none;
     z-index:999;
-}
-
-/*RESPONSIVE DESIGN*/
-@media (max-width:900px){
-    .nav-links{
-        gap:15px;
-    }
-    .hero h1{
-        font-size:38px;
-    }
-    .hero-image{
-        margin-right: 0;
-    }
+    transition: all 0.3s ease;
+    font-size: 22px;
+    align-items: center;
     
-    .image-frame{
-        width:260px;
-        height:320px;
-    }
-
-    .skills-grid,
-    .projects-grid{
-        grid-template-columns: repeat(2, 1fr);
-    }
 }
 
-@media (max-width: 700px){
-    .navbar{
+.backToTop:hover{
+    background: #a16814;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(16, 38, 63, 0.3);
+    
+}
+
+/*RESPONSIVE HAMBURGER NAVIGATION*/
+
+/*Desktop*/
+.menu-Toggle{
+    display:none;
+    background:transparent;
+    border:none;
+    color:var(--navy);
+    font-size:26px;
+    cursor:pointer;
+    padding: 8px;
+}
+
+.navbar {
+    position:relative;
+}
+
+/*MOBILE AND TABLET */
+
+@media screen and (max-width:768px) {
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 2000;
+        overflow:visible;
+    }
+
+    .navbar {
+        min-height: 70px;
+        padding: 0 6%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
         position:relative;
     }
-
     .menu-toggle{
-        display:block;
+        display: flex;
+        align-items:center;
+        justify-content:center;
+        width:45px;
+        height:45px;
+        border-radius:6px;
+        z-index: 2002;
+    }
+    .menu-toggle:hover{
+        background: var(--light);
+        color: var(--gold);
     }
 
     .nav-links{
-        position:absolute;
-        top:75px;
-        left: 0;
-        width: 100%;
-        background:white;
         display:none;
-        flex-direction:column;
-        align-items:center;
-        padding:25px;
-        box-shadow: 0 5px15px rgba (0,0,0,0.1);
-    }
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:white;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 0;
+        margin: 0;
+        list-style:none;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        z-index: 2001;
 
-    .nav-links.active{
+    }
+     .nav-links.active{
         display:flex;
-    }
+     }
 
-    .hero {
-        flex-direction:column-reverse;
-        text-align:center;
-        padding:65px 6%;
-    }
+     .nav-links li{
+        width:100%;
+        text-align: center;
+        padding: 0;
+     }
 
-    .hero-buttons,
-    .social-links{
+     .nav-links li a {
+        display: block;
+        padding: 13px 20px;
+        font-size:15px;
+        color: var(--navy);
+     }
+
+     .nav-links li a:hover{
+        background: var(--light);
+        color: var(--gold);
+     }
+
+     .nav-links .contact-btn{
+        display:inline-block;
+        margin: 8px;
+     }
+}
+     
+     /*BACK TO TOP BUTTON*/
+
+     .backToTop {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        width: 48px;
+        height: 48px;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        background: var(--gold);
+        color: white;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        font-size: 21px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        z-index:1500;
+        transition: 0.3s ease;
+     }
+
+     .backToTop:hover{
+        background: var(--navy);
+        transform: translateY(-5px);
+     }
+
+     /*WHATSAPP CONTACT BUTTON*/
+     
+     .whatsapp-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        background: #25D366;
+        color: white;
+        padding: 13px 22px;
+        margin: 15px 0;
+        font-weight: 600;
+        transition: 0.3s ease;
+     }
+
+     .whatsapp-btn{
+        display: inline-flex;
+        align-items:center;
         justify-content:center;
-    }
+        gap:10px;
+        background: #25D366;
+        color: white;
+        padding: 13px 22px;
+        border-radius: 30px;
+        margin: 15px 0;
+        font-weight:600;
+        transition:0.3s ease;
+     }
 
-    .hero-image {
-        margin-bottom:20px;
-    }
+     .whatsapp-btn i{
+        font-size: 23px;
+     }
 
-    .floating-card{
-        left: -20px;
-    }
+     .whatsapp-btn:hover{
+        background: #128c7e;
+        color:white;
+        transform: translateY(-3PX);
+     }
 
-    .hero h1{
-        font-size:34px;
-    }
+     /*FLOATING WHATSAPP BUTTON */
 
-    .hero h2 {
-        font-size:21px;
-    }
+     .floating-whatsapp {
+        position: fixed;
+        bottom: 95px;
+        right: 25px;
+        width: 58px;
+        height: 58px;
+        display: flex;
+        align-items:center;
+        justify-content: center;
+        background: #25D366;
+        color:white;
+        border: 3px solid white;
+        border-radius: 50%;
+        font-size: 32px;
+        text-decoration: none;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        z-index: 1500;
+        transition: 0.3s ease;
+     }
 
-    .about-content,
-    .contact-container{
-        grid-template-columns: 1fr;
-    }
-    
-    .skills.grid,
-    .projects-grid {
-        grid-template-columns: 1fr;
-    }
+     .floating-whatsapp:hover{
+        background:#128c7e;
+        color:white;
+        transition: scale(1.1);
+     }
 
-    .section{
-        padding:65px 6%;
-    }
+     @media screen and (max-width: 600px){
 
-    .section-heading h2 {
-        font-size:29px;
-    }
+        .floating-whatsapp {
+            width: 52px;
+            height: 52px;
+            right: 18px;
+            bottom: 85px;
+            font-size: 28px;
+        }
 
-    .about-stats{
-        gap:12px;
-    }
-}
-
-@media (max-width:380px) {
-    .image-frame{
-        width:230px;
-        height:280;
-    }
-
-    .hero h1{
-        font-size:29px;
-    }
-}
+        .backToTop {
+            width: 43px;
+            height: 43px;
+            right: 22px;
+            bottom: 25px;
+        }
+     }
