@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Selected quantity surveying projects and professional contributions by Lawrence Guya.">
+    <meta name="theme-color" content="#10263F">
+    <title>Projects &amp; Professional Work | Lawrence Guya</title>
+    <link rel="icon" type="image/png" href="profilepic.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="collection-page">
+    <header class="site-header"><nav class="navbar" aria-label="Primary navigation">
+        <a class="logo" href="index.html#home" aria-label="Lawrence Guya home">LAWRENCE GUYA</a>
+        <ul class="nav-links" id="navLinks"><li><a href="index.html#home">Home</a></li><li><a href="about.html">About</a></li><li><a href="explore.html" aria-current="page">Explore</a></li><li><a href="articles.html">Articles</a></li><li><a href="gallery.html">Gallery</a></li><li><a class="contact-btn" href="contact.html">Contact</a></li></ul>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks"><i class="fas fa-bars" aria-hidden="true"></i></button>
+    </nav></header>
+    <main>
+        <section class="collection-page-intro">
+            <p class="collection-page-eyebrow">PROJECTS &amp; PROFESSIONAL WORK</p>
+            <h1>Work and contributions in practice.</h1>
+            <p>A selection of quantity surveying projects and professional contributions across the construction industry.</p>
+        </section>
+        <section class="section collection-browser" data-collection-browser data-collection-type="projects" data-entry-template="projectCardTemplate" aria-label="Projects and professional work">
+            <div class="collection-controls" role="group" aria-label="Filter project categories">
+                <button type="button" class="collection-filter is-active" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" class="collection-filter" data-filter="quantity-surveying-project" aria-pressed="false">Quantity Surveying Projects</button>
+                <button type="button" class="collection-filter" data-filter="practical-assignment" aria-pressed="false">Practical Assignments</button>
+                <button type="button" class="collection-filter" data-filter="professional-contribution" aria-pressed="false">Professional Contributions</button>
+            </div>
+            <div class="collection-results project-results" aria-live="polite">
+                <p class="collection-empty-state" data-collection-empty>No entries have been added to this collection yet.</p>
+                <p class="collection-empty-state" data-collection-no-results hidden>No entries match this category.</p>
+            </div>
+        </section>
+        <template id="projectCardTemplate">
+            <article class="content-entry-card" data-collection-entry data-category="" data-search-text="">
+                <img class="content-entry-image" data-entry-image src="" alt="">
+                <div class="content-entry-copy">
+                    <p class="entry-category" data-entry-category></p>
+                    <p class="entry-meta"><time class="entry-date" data-entry-date></time><span class="entry-location" data-entry-location></span></p>
+                    <h2 class="entry-title" data-entry-title></h2>
+                    <p class="entry-description" data-entry-description></p>
+                    <a class="entry-link" data-entry-link href="">View Project <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </article>
+        </template>
+        <template id="projectDetailTemplate">
+            <article class="detail-entry">
+                <header class="detail-entry-header"><p class="entry-category"></p><h1 class="entry-title"></h1><p class="entry-meta"><time class="entry-date"></time><span class="entry-location"></span></p><img class="detail-entry-featured" src="" alt=""></header>
+                <section data-optional-section><h2>Overview</h2><div data-field="overview"></div></section>
+                <section data-optional-section><h2>Context</h2><div data-field="context"></div></section>
+                <section data-optional-section><h2>My Role / Contribution</h2><div data-field="role"></div></section>
+                <section data-optional-section><h2>Approach</h2><div data-field="approach"></div></section>
+                <section data-optional-section><h2>Outcome</h2><div data-field="outcome"></div></section>
+                <section data-optional-section><h2>Reflections / Lessons</h2><div data-field="reflections"></div></section>
+                <div class="detail-gallery" data-field="additional-media" aria-label="Additional photographs, drawings and supporting documents"></div>
+            </article>
+        </template>
+    </main>
+    <footer class="site-footer"><div class="footer-main"><div class="footer-brand"><a class="footer-wordmark" href="index.html#home">LAWRENCE GUYA</a><p>I write. I teach. I connect.</p></div><nav class="footer-nav" aria-label="Footer navigation"><a href="index.html#home">Home</a><a href="about.html">About</a><a href="explore.html" aria-current="page">Explore</a><a href="articles.html">Articles</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav><div class="footer-social" aria-label="Social media"><a data-profile-key="linkedin" aria-label="Lawrence Guya on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a></div></div><div class="footer-bottom"><p>&copy; <span id="year"></span> Lawrence Guya. All rights reserved.</p></div></footer>
+    <script src="collection-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

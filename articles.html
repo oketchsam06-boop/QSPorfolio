@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Construction writing, commentary and perspectives by Lawrence Guya.">
+    <meta name="theme-color" content="#10263F">
+    <title>Articles &amp; Commentary | Lawrence Guya</title>
+    <link rel="icon" type="image/png" href="profilepic.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="articles-page">
+    <header class="site-header"><nav class="navbar" aria-label="Primary navigation">
+        <a class="logo" href="index.html#home" aria-label="Lawrence Guya home">LAWRENCE GUYA</a>
+        <ul class="nav-links" id="navLinks"><li><a href="index.html#home">Home</a></li><li><a href="about.html">About</a></li><li><a href="explore.html">Explore</a></li><li><a href="articles.html" aria-current="page">Articles</a></li><li><a href="gallery.html">Gallery</a></li><li><a class="contact-btn" href="contact.html">Contact</a></li></ul>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks"><i class="fas fa-bars" aria-hidden="true"></i></button>
+    </nav></header>
+    <main>
+        <section class="articles-page-intro">
+            <p>ARTICLES &amp; COMMENTARY</p>
+            <h1>Ideas, perspectives and conversations about construction.</h1>
+            <p>I write to explore the questions, developments and ideas shaping the construction industry. From its commercial realities and professional practices to emerging technologies and construction across Africa, these are some of the subjects I investigate, question and share my perspectives on.</p>
+            <a class="articles-follow-link" data-profile-key="linkedin">Follow on LinkedIn <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        </section>
+        <section class="section articles-featured-section">
+            <div class="articles-section-heading"><p>FEATURED ARTICLE</p><h2>Selected writing</h2></div>
+            <div class="featured-article-mount" data-featured-article></div>
+            <p class="article-empty" data-no-featured>No featured articles have been added yet.</p>
+        </section>
+        <section class="section articles-browser" data-article-browser>
+            <div class="articles-section-heading"><p>LATEST WRITING</p><h2>Browse by subject</h2></div>
+            <div class="article-filters" role="group" aria-label="Filter articles by subject">
+                <button class="article-filter is-active" type="button" data-article-filter="all" aria-pressed="true">All articles</button>
+                <button class="article-filter" type="button" data-article-filter="understanding-construction-industry" aria-pressed="false">Understanding the Construction Industry</button>
+                <button class="article-filter" type="button" data-article-filter="commercial-construction-economics" aria-pressed="false">Commercial &amp; Construction Economics</button>
+                <button class="article-filter" type="button" data-article-filter="future-construction" aria-pressed="false">The Future of Construction</button>
+                <button class="article-filter" type="button" data-article-filter="construction-africa" aria-pressed="false">Construction in Africa</button>
+                <button class="article-filter" type="button" data-article-filter="professional-judgment-perspectives" aria-pressed="false">Professional Judgment &amp; Perspectives</button>
+            </div>
+            <div class="article-archive-tools">
+                <label for="articleSearch">Article archive</label>
+                <div class="article-search"><i class="fas fa-magnifying-glass" aria-hidden="true"></i><input id="articleSearch" type="search" placeholder="Search by title or subject"></div>
+            </div>
+            <div class="article-grid" id="articleGrid" aria-live="polite"></div>
+            <p class="article-empty" id="articleEmpty">No articles have been added yet.</p>
+            <p class="article-empty" id="articleNoResults" hidden>No articles match this subject or search.</p>
+            <button class="article-load-more" id="articleLoadMore" type="button" hidden>Load More</button>
+        </section>
+        <template id="articleCardTemplate">
+            <article class="article-card">
+                <a class="article-card-image-link" data-article-link href=""><img class="article-card-image" data-article-image src="" alt="" loading="lazy"></a>
+                <div class="article-card-copy"><p class="article-card-category" data-article-category></p><p class="article-card-meta"><time data-article-date></time><span data-article-reading-time></span></p><h3><a data-article-link-title data-article-link href=""></a></h3><p class="article-card-intro" data-article-intro></p><a class="article-read-link" data-article-link href="">Read Article <i class="fas fa-arrow-right" aria-hidden="true"></i></a></div>
+            </article>
+        </template>
+        <template id="featuredArticleTemplate">
+            <a class="featured-article-card" data-article-link href=""><img data-article-image src="" alt=""><div><p class="article-card-category" data-article-category></p><p class="article-card-meta"><time data-article-date></time><span data-article-reading-time></span></p><h2 data-article-title></h2><p class="article-card-intro" data-article-intro></p><span>Read Article <i class="fas fa-arrow-right" aria-hidden="true"></i></span></div></a>
+        </template>
+    </main>
+    <footer class="site-footer"><div class="footer-main"><div class="footer-brand"><a class="footer-wordmark" href="index.html#home">LAWRENCE GUYA</a><p>I write. I teach. I connect.</p></div><nav class="footer-nav" aria-label="Footer navigation"><a href="index.html#home">Home</a><a href="about.html">About</a><a href="explore.html">Explore</a><a href="articles.html" aria-current="page">Articles</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav><div class="footer-social" aria-label="Social media"><a data-profile-key="linkedin" aria-label="Lawrence Guya on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a></div></div><div class="footer-bottom"><p>&copy; <span id="year"></span> Lawrence Guya. All rights reserved.</p></div></footer>
+    <script src="articles-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

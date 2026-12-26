@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10263F">
+    <title>Collection Entry | Lawrence Guya</title>
+    <link rel="icon" type="image/png" href="profilepic.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="collection-page">
+    <header class="site-header"><nav class="navbar" aria-label="Primary navigation">
+        <a class="logo" href="index.html#home" aria-label="Lawrence Guya home">LAWRENCE GUYA</a>
+        <ul class="nav-links" id="navLinks"><li><a href="index.html#home">Home</a></li><li><a href="about.html">About</a></li><li><a href="explore.html" aria-current="page">Explore</a></li><li><a href="articles.html">Articles</a></li><li><a href="gallery.html">Gallery</a></li><li><a class="contact-btn" href="contact.html">Contact</a></li></ul>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks"><i class="fas fa-bars" aria-hidden="true"></i></button>
+    </nav></header>
+    <main>
+        <section class="collection-page-intro entry-page-intro">
+            <p class="collection-page-eyebrow" data-detail-category></p>
+            <h1 data-detail-title></h1>
+            <p class="entry-detail-meta"><time data-detail-date></time><span data-detail-location></span></p>
+            <p class="entry-detail-basis" data-detail-basis hidden></p>
+            <p class="entry-detail-description" data-detail-description></p>
+        </section>
+        <article class="detail-entry" data-detail-root hidden>
+            <img class="detail-entry-featured" data-detail-image src="" alt="">
+            <section data-entry-section="overview"><h2>Overview</h2><div data-entry-field="overview"></div></section>
+            <section data-entry-section="context"><h2>Context</h2><div data-entry-field="context"></div></section>
+            <section data-entry-section="role"><h2>My Role / Contribution</h2><div data-entry-field="role"></div></section>
+            <section data-entry-section="approach"><h2>Approach</h2><div data-entry-field="approach"></div></section>
+            <section data-entry-section="outcome"><h2>Outcome</h2><div data-entry-field="outcome"></div></section>
+            <section data-entry-section="reflections"><h2>Reflections / Lessons</h2><div data-entry-field="reflections"></div></section>
+            <section data-entry-section="encountered"><h2>What I Encountered</h2><div data-entry-field="encountered"></div></section>
+            <section data-entry-section="observed"><h2>What I Observed</h2><div data-entry-field="observed"></div></section>
+            <section data-entry-section="takeaways"><h2>What I Took Away</h2><div data-entry-field="takeaways"></div></section>
+            <section data-entry-section="question"><h2>The Question</h2><div data-entry-field="question"></div></section>
+            <section data-entry-section="subject"><h2>Understanding the Subject</h2><div data-entry-field="subject"></div></section>
+            <section data-entry-section="findings"><h2>What the Research Revealed</h2><div data-entry-field="findings"></div></section>
+            <section data-entry-section="implications"><h2>Industry Implications</h2><div data-entry-field="implications"></div></section>
+            <section data-entry-section="perspective"><h2>My Perspective</h2><div data-entry-field="perspective"></div></section>
+            <section data-entry-section="story"><h2>The Story</h2><div data-entry-field="story"></div></section>
+            <section data-entry-section="background"><h2>The Background</h2><div data-entry-field="background"></div></section>
+            <section data-entry-section="constructionPerspective"><h2>The Construction Perspective</h2><div data-entry-field="constructionPerspective"></div></section>
+            <section data-entry-section="takeaway"><h2>My Takeaway</h2><div data-entry-field="takeaway"></div></section>
+            <section data-entry-section="peopleProjects"><h2>People &amp; Projects</h2><div data-entry-field="peopleProjects"></div></section>
+            <section data-entry-section="sources"><h2>Sources &amp; Further Reading</h2><ul data-entry-field="sources"></ul></section>
+            <section data-entry-section="credits"><h2>Sources &amp; Credits</h2><ul data-entry-field="credits"></ul></section>
+            <section data-entry-section="interviewee"><h2>Interviewee</h2><div class="interviewee-profile" data-entry-field="interviewee"></div></section>
+            <section data-entry-section="qa"><h2>The Conversation</h2><div class="interview-qa" data-entry-field="qa"></div></section>
+            <section data-entry-section="related"><h2>Related Research</h2><div data-entry-field="related"></div></section>
+            <section data-entry-section="media"><h2>In Pictures &amp; Supporting Material</h2><div class="detail-gallery" data-entry-field="media"></div></section>
+        </article>
+        <p class="entry-not-found" data-detail-not-found hidden>This entry has not been published yet. Browse the collections to find published work.</p>
+        <a class="entry-back-link" data-detail-back href="explore.html"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Explore</a>
+    </main>
+    <footer class="site-footer"><div class="footer-main"><div class="footer-brand"><a class="footer-wordmark" href="index.html#home">LAWRENCE GUYA</a><p>I write. I teach. I connect.</p></div><nav class="footer-nav" aria-label="Footer navigation"><a href="index.html#home">Home</a><a href="about.html">About</a><a href="explore.html">Explore</a><a href="articles.html">Articles</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav><div class="footer-social" aria-label="Social media"><a data-profile-key="linkedin" aria-label="Lawrence Guya on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a></div></div><div class="footer-bottom"><p>&copy; <span id="year"></span> Lawrence Guya. All rights reserved.</p></div></footer>
+    <script src="collection-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
