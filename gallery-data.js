@@ -33,7 +33,7 @@ window.galleryPhotos = [
     {
         id: "construction-professionals",
         title: "Professionals reviewing plans",
-        src: "construction_engineers.png",
+        src: "lawrenceConnect.jpeg",
         alt: "Construction professionals reviewing project plans together",
         categories: ["people-industry-events", "places-perspectives"],
         albumId: "construction-perspectives"
