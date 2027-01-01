@@ -794,7 +794,7 @@ if (contactForm) {
         });
     });
 
-    contactForm.addEventListener("submit", async (event) => {
+    contactForm.addEventListener("submit", (event) => {
         event.preventDefault();
         const isValid = Object.keys(fields).map(validateField).every(Boolean);
         if (!isValid) {
@@ -811,32 +811,18 @@ if (contactForm) {
             return;
         }
 
-        submitButton.disabled = true;
-        submitButton.textContent = "SENDING...";
-        status.textContent = "Sending your message...";
+        const formData = new FormData(contactForm);
+        const emailSubject = `Portfolio enquiry: ${formData.get("subject")}`;
+        const emailBody = [
+            `Name: ${formData.get("name")}`,
+            `Email: ${formData.get("email")}`,
+            `Organisation: ${formData.get("organization") || "Not provided"}`,
+            `Subject: ${formData.get("subject")}`,
+            "",
+            formData.get("message")
+        ].join("\n");
 
-        try {
-            const response = await fetch(contactForm.action, {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json",
-                    "Accept": "application/json"
-                },
-                body: JSON.stringify(Object.fromEntries(new FormData(contactForm).entries()))
-            });
-            const result = await response.json();
-
-            if (!response.ok || result.success === false) {
-                throw new Error(result.message || "The form service did not accept the message.");
-            }
-
-            contactForm.reset();
-            status.textContent = "Thank you. Your message has been sent.";
-        } catch (error) {
-            status.textContent = "Your message could not be sent. Please email Lawrenceguya1@gmail.com instead.";
-        } finally {
-            submitButton.disabled = false;
-            submitButton.textContent = "SEND MESSAGE";
-        }
+        status.textContent = "Opening your email app. Review the message and send it to complete your enquiry.";
+        window.location.href = `${contactForm.action}?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
     });
 }
