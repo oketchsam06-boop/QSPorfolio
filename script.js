@@ -812,7 +812,7 @@ if (contactForm) {
         }
 
         const formData = new FormData(contactForm);
-        const emailSubject = `Portfolio enquiry: ${formData.get("subject")}`;
+        const emailSubject = `Enquiry: ${formData.get("subject")}`;
         const emailBody = [
             `Name: ${formData.get("name")}`,
             `Email: ${formData.get("email")}`,
