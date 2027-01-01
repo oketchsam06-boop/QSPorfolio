@@ -6,8 +6,8 @@ const digitalProfileUrls = Object.freeze({
 });
 
 const contactDetails = Object.freeze({
-    email: { href: "mailto:lawrenceguya@gmail.com", label: "lawrenceguya@gmail.com" },
-    phone: { href: "tel:+254705416668", label: "+254 705 416 668" },
+    email: { href: "mailto:Lawrenceguya1@gmail.com", label: "Lawrenceguya1@gmail.com" },
+    phone: { href: "tel:+254140118028", label: "0140118028" },
     whatsapp: { href: "https://wa.me/254748804014", label: "WhatsApp" }
 });
 
@@ -833,7 +833,7 @@ if (contactForm) {
             contactForm.reset();
             status.textContent = "Thank you. Your message has been sent.";
         } catch (error) {
-            status.textContent = "Your message could not be sent. Please email lawrenceguya@gmail.com instead.";
+            status.textContent = "Your message could not be sent. Please email Lawrenceguya1@gmail.com instead.";
         } finally {
             submitButton.disabled = false;
             submitButton.textContent = "SEND MESSAGE";
